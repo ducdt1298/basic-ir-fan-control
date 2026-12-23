@@ -1,5 +1,11 @@
 # Basic IR fan control
 
+> [!IMPORTANT]
+> **This repository is archived.** Use [hub-ir-remote](https://github.com/ducdt1298/hub-ir-remote)
+> instead: the same one-code-per-press card for any IR device, with a colour,
+> an icon and a layout of its own per card, all set in YAML. Its README explains
+> how to move a basic-ir-fan-control card across; the device files do not change.
+
 A remote's buttons, drawn on a Home Assistant dashboard. Each press transmits
 exactly one IR code from a [HubIR](https://github.com/ducdt1298/hub-ir) device
 file — no more, no less, the way the remote itself does.
